@@ -1,4 +1,6 @@
-Testing thus far has been manual. Running MaSp in a terminal and then mostly using "test-web-root" website and clicking the links with different browsers. Some things can't be tested with a browser, like a directory traversal attack:
+# Overview
+
+Testing thus far has been manual. Running MaSpX in a terminal and then mostly using "test-web-root" website and clicking the links with different browsers. Some things can't be tested with a browser, like a directory traversal attack:
 
 `printf "GET /../README.md\r\n" | nc localhost 80`
 
@@ -7,3 +9,7 @@ For some reason, browsers automatically remove special file characters like ".."
 MaSpX is verified to work with Opera, Chrome and Edge (Explorer).
 
 One of the things I didn't get to was making an automated test harness for MaSpX, basically the idea was for a shell script that automatically gets every page in "test-web-root" and checks it against the file found using the file system to make sure they are the same. Any errors in the web servers will ensure that the web get and file system query are different, throwing an error. It'd be nice to test the functionality of MaSpX by running a single script, instead of manually navigating to every link on a test website.
+
+# Running MaSpX
+
+Running MaSpX is as simple as invoking the program in a terminal window with no options (MaSpX currently supports no options). I typically use PowerShell since it's easy to call up in Windows Explorer. Here's what it should look like when you start MaSpX at a8aae817f35a7eea7f2673e6549728ee23e6824d 
