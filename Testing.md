@@ -12,6 +12,6 @@ One of the things I didn't get to was making an automated test harness for MaSpX
 
 # Running MaSpX
 
-Running MaSpX is as simple as invoking the program in a terminal window with no options (MaSpX currently supports no options). I typically use PowerShell since it's easy to call up in Windows Explorer. Here's what it should look like when you start MaSpX at [a8aae817](https://github.com/syreal17/MaSpX/commit/a8aae817f35a7eea7f2673e6549728ee23e6824d)
+Running MaSpX is as simple as invoking the program in a terminal window with no options (MaSpX currently supports no options). I typically use PowerShell since it's easy to call up in Windows Explorer. Here's what it should look like when you start MaSpX from commit [a8aae817](https://github.com/syreal17/MaSpX/commit/a8aae817f35a7eea7f2673e6549728ee23e6824d)
 
 ![scrn](https://embracingeternity.files.wordpress.com/2018/05/startingmaspx.png "Starting Up MaSpX")
