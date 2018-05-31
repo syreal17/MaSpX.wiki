@@ -19,3 +19,5 @@ Running MaSpX is as simple as invoking the program in a terminal window with no 
 The typical messages for a client accessing the default page of the "test-web-root" website is as follows:
 
 ![scrn](https://embracingeternity.files.wordpress.com/2018/05/typicalmsgsforcxn.png "Typical Messages")
+
+The server first echos the raw request and any carriage return and line feeds character. The second echo does not include these special characters. The "Filename:" line shows internally what the server has interpreted the target of the request to be. The only other line is "Not Standard,Printable" which indicates when the file reading operation of the server has encountered a byte that falls outside of standard ASCII ranging, indicating a binary file. This is important for determining what the type of the file is sans use of the extension (though if it is a text-based file, then the extension is used to determine the type).
