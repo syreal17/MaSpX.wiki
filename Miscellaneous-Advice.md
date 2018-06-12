@@ -1,0 +1,5 @@
+* Be careful to consult Carnegie Mellon University's Software Engineering Institute guidelines for creating secure software while programming MaSpX. I recommend the [guidelines for Java](https://wiki.sei.cmu.edu/confluence/display/seccode/SEI+CERT+Coding+Standards) as the closest language to Ada/SPARK. For instance, these guidelines were crucial in my implementation of canonicalization and sanitation and saved my creating some sub-optimal homebrew.
+
+* I would recommend testing MaSpX against web server fuzzers such as [honggfuzz](https://github.com/google/honggfuzz).
+
+* This is more your boss's call, but it would be prudent to hire pentester(s) to try and break MaSpX. We certainly need more than just one or two people looking at this before it becomes operational. Remember that only half of Apache httpd security errors were related to language deficiencies and the other half were design or implementation based, of which MaSpX is still vulnerable.
